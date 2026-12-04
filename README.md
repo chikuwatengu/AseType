@@ -1,23 +1,25 @@
-⌨️🎨 AseType (v0.2.0 Alpha)
+# ⌨️🎨 AseType (v0.1.0 Alpha)
 
-Pixeling like typing...  
-Pushing pixels like typing...  
-Type Your "DOTTOE" with AseType!!
+> Pixeling like typing...  
+> Dotting like typing...  
+>Type Your "DOTTOE" with AseType!!  
+>
+> **レトロ職人のようにキーボードでドットを打とう！ / Type your pixels like a retro artisan!**  
+> **Aseprite** のための、キーボード＆アーケードスティック操作特化型コントローラー＆ステータスHUD拡張機能です。  
+> A keyboard-driven (and arcade-stick friendly!) pixel art controller & HUD extension for **Aseprite**.
 
-レトロ職人のようにキーボードでドットを打とう！ / Type your pixels like a retro artisan!
-Aseprite のための、キーボード＆アーケードスティック操作特化型コントローラー＆ステータスHUD拡張機能です。
-A keyboard-driven (and arcade-stick friendly!) pixel art controller & HUD extension for Aseprite.
-日本語 | English
+[日本語](#-日本語) | [English](#-english)
 
-🇯🇵 日本語
+---
 
+## 🇯🇵 日本語
 
-✨ AseType とは？
+### ✨ AseType とは？
 
 AseType は、80年代のレトロPC（PC-88/98、MSX、X68000など）でキーボードをパチパチ叩いてドット絵を打っていた頃の心地よさと、アーケードスティックのようなキビキビした操作感を現代の Aseprite に持ち込む拡張機能です。
 マウス操作による手首の疲れを軽減したいとき、資料を片手に持ちながら片手で操作したいとき、あるいはJoyToKeyやSteam入力を介してジョイスティックでドット絵を描きたいときに最適です！
 
-🌟 主な機能 (v0.2.0)
+### 🌟 主な機能 (v0.1.0)
 
 • 複数移動プロファイルの同時有効化: カーソルキー、Emacs風（P/N/B/F）、Vi風（K/J/H/L） を同時に有効化可能。作業中に姿勢を変えても、設定を切り替えることなくシームレスに操作できます。
 • 安心の [M] 安全復帰キー: どの描画・選択モードからでも [M]（または Esc）ひとつで、誤爆のないニュートラルな MOVE モードへ即座に復帰できます。
@@ -30,7 +32,7 @@ AseType は、80年代のレトロPC（PC-88/98、MSX、X68000など）でキー
 • 専用ピクセル Undo / Redo ([U] / [R]): カーソル移動による選択範囲の履歴に邪魔されず、実際のドット描画・消去だけをダイレクトに取り消し・やり直しできます。
 • カスタマイズ＆コンパクトHUD: Tab キーでHUDを最小化してキャンバスの視界を広く保てるほか、設定画面（? またはHUD右クリック）から Space キーのトグル動作切替や移動歩幅を変更できます。
 
-🚀 インストール方法
+### 🚀 インストール方法
 
 1. package.json と main.lua をダウンロードします（またはReleasesから .aseprite-extension を入手します）。
 2. 手動でパッケージ化する場合は、package.json と main.lua の2つを選択して .zip 形式で圧縮し、拡張子を .aseprite-extension に変更します。
@@ -41,7 +43,7 @@ Edit > Preferences > Extensions > Add Extension
 File > Scripts > AseType: Open / Focus Controller HUD
 (※ヒント：Edit > Keyboard Shortcuts から AseType: Open / Focus Controller HUD に好きなショートカットキー（例：Alt+A）を割り当てておくと、起動直後やキャンバス操作からいつでも一発でHUDを呼び出せて便利です！)
 
-🎮 基本操作一覧（初期設定）
+### 🎮 基本操作一覧（初期設定）
 
 
 キー	操作内容
@@ -61,15 +63,15 @@ Tab	HUDのコンパクト表示 / 標準表示の切り替え
 ? / HUD上で右クリック	設定ダイアログを開く
 
 
-🇬🇧 English
+## 🇬🇧 English
 
 
-✨ What is AseType?
+### ✨ What is AseType?
 
 AseType brings the tactile joy of 80s retro computer pixel-pushing and arcade-style precision into modern Aseprite.
 Whether you want to rest your mouse hand, draw pixel art on a handheld device, or hook up an arcade stick via JoyToKey / Steam Input, AseType turns your keyboard into a dedicated pixel-art controller!
 
-🌟 Features (v0.2.0)
+### 🌟 Features (v0.2.0)
 
 • Multi-Profile Simultaneous Movement: Enable Arrow Keys, Emacs-style (P/N/B/F), and Vi-style (K/J/H/L) at the same time—switch postures effortlessly without changing settings!
 • [M] Safe-Move Reset Key: Press [M] (or Esc) from any mode to immediately return to the neutral MOVE state and prevent accidental strokes.
@@ -82,7 +84,7 @@ Whether you want to rest your mouse hand, draw pixel art on a handheld device, o
 • Dedicated Pixel Undo / Redo ([U] / [R]): Steps directly through your pixel edits without getting bogged down by cursor movement selection history.
 • Customizable & Compact HUD: Press Tab to shrink the HUD for maximum canvas space, or open Settings (? / Right-Click) to customize fast-move step size and Space key toggle behavior.
 
-🚀 Installation
+### 🚀 Installation
 
 1. Download package.json and main.lua (or the .aseprite-extension package from Releases).
 2. If building manually, select both package.json and main.lua, compress them into a .zip file, and rename the extension to .aseprite-extension.
@@ -93,7 +95,7 @@ Edit > Preferences > Extensions > Add Extension
 File > Scripts > AseType: Open / Focus Controller HUD
 (Tip: Assign a keyboard shortcut such as Alt+A to AseType: Open / Focus Controller HUD in Edit > Keyboard Shortcuts so you can summon or refocus the HUD in a single keystroke!)
 
-🎮 Default Controls
+### 🎮 Default Controls
 
 
 Key	Action
@@ -113,7 +115,7 @@ Tab	Toggle Compact / Standard HUD
 ? / Right-Click	Open Settings dialog
 
 
-🗺️ Roadmap / 今後の開発予定
+### 🗺️ Roadmap / 今後の開発予定
 
 • v0.1.0: 基本移動、複数プロファイル同時対応、HUD・基本モード実装 / Core keyboard movement, multi-profile support, basic HUD & modes
 • v0.2.0 (In Progress):
@@ -121,7 +123,7 @@ Tab	Toggle Compact / Standard HUD
 	• 残りの v0.2.0 予定タスクの実装・調整 / Remaining planned v0.2.0 enhancements & polish
 • Future: カスタム .aseprite アニメーションスキン対応（待機・打鍵連動・コンボ・非アクティブ時のおやすみゴースト演出） / Custom .aseprite animated mascot skins (idle, typing, combo, and sleepy ghost mode when inactive!)
 
-📜 License & Copyright / ライセンス・著作権
+### 📜 License & Copyright / ライセンス・著作権
 
 現在は初期アルファ開発段階のため、すべての権利を留保しています（オープンソースライセンスおよび配布条件については今後のリリースで公開予定です）。
 All rights reserved (Proprietary during early alpha development). Licensing terms for open-source / distribution will be announced in future releases.
