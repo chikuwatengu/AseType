@@ -1,0 +1,23 @@
+{
+  "name": "asetype",
+  "displayName": "AseType",
+  "description": "Keyboard-driven pixel art controller & HUD for Aseprite",
+  "version": "0.1.0",
+  "author": {
+    "name": "AseType Contributors"
+  },
+  "categories": [
+    "Scripts"
+  ],
+  "engines": {
+    "aseprite": ">=1.3.0"
+  },
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./main.lua"
+      }
+    ]
+  }
+}
+
