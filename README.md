@@ -1,4 +1,4 @@
-# ⌨️🎨 AseType (v0.1.0 Alpha)
+  # ⌨️🎨 AseType (v0.1.0 Alpha)
 
 > Pixeling like typing...  
 > Dotting like typing...  
@@ -19,16 +19,16 @@
 AseType は、80年代のレトロPC（PC-88/98、MSX、X68000など）でキーボードをパチパチ叩いてドット絵を打っていた頃の心地よさと、アーケードスティックのようなキビキビした操作感を現代の Aseprite に持ち込む拡張機能です。
 マウス操作による手首の疲れを軽減したいとき、資料を片手に持ちながら片手で操作したいとき、あるいはJoyToKeyやSteam入力を介してジョイスティックでドット絵を描きたいときに最適です！
 
-### 🌟 主な機能 (v0.1.0)
+### 🌟 主な機能 (v0.2.0)
 
 • 複数移動プロファイルの同時有効化: カーソルキー、Emacs風（P/N/B/F）、Vi風（K/J/H/L） を同時に有効化可能。作業中に姿勢を変えても、設定を切り替えることなくシームレスに操作できます。
 • 安心の [M] 安全復帰キー: どの描画・選択モードからでも [M]（または Esc）ひとつで、誤爆のないニュートラルな MOVE モードへ即座に復帰できます。
 • 多彩な描画・選択モード:
-	• MOVE — キャンバス上を自由にカーソル移動
-	• AUTO_DRAW — カーソル移動に合わせて連続描画（Shift 高速移動時もブレゼンハム補間で途切れず描画）
-	• AUTO_ERASE — カーソル移動に合わせて連続消去（高速移動時もライン補間対応）
-	• STEP_DRAW — 1px移動時は1マス飛ばしの点線描画、Shift 高速移動時は着地点ごとに等間隔で点打ち
-	• SELECT — キーボード操作で矩形選択範囲を拡張し、Space で選択範囲の塗りつぶし、X で選択範囲の消去が可能
+• MOVE — キャンバス上を自由にカーソル移動
+• AUTO_DRAW — カーソル移動に合わせて連続描画（Shift 高速移動時もブレゼンハム補間で途切れず描画）
+• AUTO_ERASE — カーソル移動に合わせて連続消去（高速移動時もライン補間対応）
+• STEP_DRAW — 1px移動時は1マス飛ばしの点線描画、Shift 高速移動時は着地点ごとに等間隔で点打ち
+• SELECT — キーボード操作で矩形選択範囲を拡張し、Space で選択範囲の塗りつぶし、X で選択範囲の消去が可能
 • 専用ピクセル Undo / Redo ([U] / [R]): カーソル移動による選択範囲の履歴に邪魔されず、実際のドット描画・消去だけをダイレクトに取り消し・やり直しできます。
 • カスタマイズ＆コンパクトHUD: Tab キーでHUDを最小化してキャンバスの視界を広く保てるほか、設定画面（? またはHUD右クリック）から Space キーのトグル動作切替や移動歩幅を変更できます。
 
@@ -76,11 +76,11 @@ Whether you want to rest your mouse hand, draw pixel art on a handheld device, o
 • Multi-Profile Simultaneous Movement: Enable Arrow Keys, Emacs-style (P/N/B/F), and Vi-style (K/J/H/L) at the same time—switch postures effortlessly without changing settings!
 • [M] Safe-Move Reset Key: Press [M] (or Esc) from any mode to immediately return to the neutral MOVE state and prevent accidental strokes.
 • Versatile Drawing & Selection Modes:
-	• MOVE — Navigate the canvas freely.
-	• AUTO_DRAW — Paint continuously as you move, with Bresenham line interpolation so fast Shift-moves never leave gaps.
-	• AUTO_ERASE — Erase continuously as you move, with line interpolation support.
-	• STEP_DRAW — Alternating 1px dotted lines on normal steps, or evenly spaced stamps at each landing spot on fast Shift-moves.
-	• SELECT — Expand rectangular selections with the keyboard, then fill the entire selection with Space or clear it with X.
+• MOVE — Navigate the canvas freely.
+• AUTO_DRAW — Paint continuously as you move, with Bresenham line interpolation so fast Shift-moves never leave gaps.
+• AUTO_ERASE — Erase continuously as you move, with line interpolation support.
+• STEP_DRAW — Alternating 1px dotted lines on normal steps, or evenly spaced stamps at each landing spot on fast Shift-moves.
+• SELECT — Expand rectangular selections with the keyboard, then fill the entire selection with Space or clear it with X.
 • Dedicated Pixel Undo / Redo ([U] / [R]): Steps directly through your pixel edits without getting bogged down by cursor movement selection history.
 • Customizable & Compact HUD: Press Tab to shrink the HUD for maximum canvas space, or open Settings (? / Right-Click) to customize fast-move step size and Space key toggle behavior.
 
@@ -119,8 +119,8 @@ Tab	Toggle Compact / Standard HUD
 
 • v0.1.0: 基本移動、複数プロファイル同時対応、HUD・基本モード実装 / Core keyboard movement, multi-profile support, basic HUD & modes
 • v0.2.0 (In Progress):
-	• [M] 安全復帰キー、高速移動時のライン補間、STEP_DRAW モード、専用 Undo/Redo、選択範囲塗りつぶし・消去 / [M] safe-move key, line interpolation, STEP_DRAW mode, dedicated Undo/Redo, selection fill & erase
-	• 残りの v0.2.0 予定タスクの実装・調整 / Remaining planned v0.2.0 enhancements & polish
+• [M] 安全復帰キー、高速移動時のライン補間、STEP_DRAW モード、専用 Undo/Redo、選択範囲塗りつぶし・消去 / [M] safe-move key, line interpolation, STEP_DRAW mode, dedicated Undo/Redo, selection fill & erase
+• 残りの v0.2.0 予定タスクの実装・調整 / Remaining planned v0.2.0 enhancements & polish
 • Future: カスタム .aseprite アニメーションスキン対応（待機・打鍵連動・コンボ・非アクティブ時のおやすみゴースト演出） / Custom .aseprite animated mascot skins (idle, typing, combo, and sleepy ghost mode when inactive!)
 
 ### 📜 License & Copyright / ライセンス・著作権
