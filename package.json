@@ -2,7 +2,7 @@
   "name": "asetype",
   "displayName": "AseType",
   "description": "Keyboard-driven pixel art controller & HUD for Aseprite",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "AseType Contributors"
   },
@@ -20,4 +20,3 @@
     ]
   }
 }
-
