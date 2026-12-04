@@ -2,7 +2,8 @@
 
 Pixeling like typing...  
 Pushing pixels like typing...  
-Type Your "DOTTOE" with AseType!!  
+Type Your "DOTTOE" with AseType!!
+
 レトロ職人のようにキーボードでドットを打とう！ / Type your pixels like a retro artisan!
 Aseprite のための、キーボード＆アーケードスティック操作特化型コントローラー＆ステータスHUD拡張機能です。
 A keyboard-driven (and arcade-stick friendly!) pixel art controller & HUD extension for Aseprite.
