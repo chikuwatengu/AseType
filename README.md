@@ -1,57 +1,10 @@
 # ⌨️🎨 AseType (v0.1.0 Alpha)
 
-> **Type your pixels like a retro artisan! / レトロ職人のようにキーボードでドットを打とう！**  
-> A keyboard-driven (and arcade-stick friendly!) pixel art controller & HUD extension for **Aseprite**.  
-> **Aseprite** のための、キーボード＆アーケードスティック操作特化型コントローラー＆ステータスHUD拡張機能です。
+> **レトロ職人のようにキーボードでドットを打とう！ / Type your pixels like a retro artisan!**  
+> **Aseprite** のための、キーボード＆アーケードスティック操作特化型コントローラー＆ステータスHUD拡張機能です。  
+> A keyboard-driven (and arcade-stick friendly!) pixel art controller & HUD extension for **Aseprite**.
 
-[English](#-english) | [日本語](#-日本語)
-
----
-
-## 🇬🇧 English
-
-### ✨ What is AseType?
-**AseType** brings the tactile joy of 80s retro computer pixel-pushing and arcade-style precision into modern **Aseprite**.  
-Whether you want to rest your mouse hand, draw pixel art on a handheld device, or hook up an arcade stick via JoyToKey / Steam Input, AseType turns your keyboard into a dedicated pixel-art controller!
-
-### 🌟 Features (v0.1.0)
-* **Multi-Profile Simultaneous Movement:** Enable **Arrow Keys**, **Emacs-style (`P/N/B/F`)**, and **Vi-style (`K/J/H/L`)** at the same time—switch postures effortlessly without changing settings!
-* **Floating Status HUD:** Always see your current mode, cursor coordinates (`X, Y`), cursor size, and active foreground color at a glance.
-* **Drawing Modes:**
-  * `MOVE` — Navigate the canvas freely.
-  * `AUTO_DRAW` — Paint continuously as you move.
-  * `AUTO_ERASE` — Erase continuously as you move.
-  * `SELECT` — Expand selection areas with the keyboard.
-* **Compact / Expanded HUD Toggle:** Press `Tab` to shrink the HUD when you want maximum canvas space.
-
-### 🚀 Installation
-1. Download `package.json` and `main.lua` (or the `.aseprite-extension` package from Releases).
-2. If building manually, select both `package.json` and `main.lua`, compress them into a `.zip` file, and rename the extension to `.aseprite-extension`.
-3. Open **Aseprite** and go to:  
-   `Edit > Preferences > Extensions > Add Extension`
-4. Select your `.aseprite-extension` file and click **OK**.
-5. Launch the HUD from:  
-   `File > AseType: Open / Focus Controller HUD`
-
-*(Tip: Assign a keyboard shortcut to `AseType: Open / Focus Controller HUD` in `Edit > Keyboard Shortcuts` so you can quickly refocus the HUD anytime!)*
-
-### 🎮 Default Controls
-
-| Key | Action |
-| :--- | :--- |
-| **Arrows** / **`P` `N` `B` `F`** | Move cursor (1px) |
-| **`Shift` + Move** | Fast move (default: 4px step) |
-| **`Space`** / **`Enter`** | Draw pixel at cursor |
-| **`X`** / **`Backspace`** | Erase pixel at cursor |
-| **`I`** | Eyedropper (Pick color at cursor) |
-| **`U`** | Undo |
-| **`D`** | Toggle `AUTO_DRAW` mode |
-| **`E`** | Toggle `AUTO_ERASE` mode |
-| **`V`** | Toggle `SELECT` mode |
-| **`[` / `]`** | Decrease / Increase cursor size (`1x1` – `16x16`) |
-| **`Tab`** | Toggle Compact / Standard HUD |
-| **`?`** / **`Right-Click`** | Open Settings dialog |
-| **`Esc`** | Reset to `MOVE` mode |
+[日本語](#-日本語) | [English](#-english)
 
 ---
 
@@ -103,16 +56,62 @@ Whether you want to rest your mouse hand, draw pixel art on a handheld device, o
 
 ---
 
+## 🇬🇧 English
+
+### ✨ What is AseType?
+**AseType** brings the tactile joy of 80s retro computer pixel-pushing and arcade-style precision into modern **Aseprite**.  
+Whether you want to rest your mouse hand, draw pixel art on a handheld device, or hook up an arcade stick via JoyToKey / Steam Input, AseType turns your keyboard into a dedicated pixel-art controller!
+
+### 🌟 Features (v0.1.0)
+* **Multi-Profile Simultaneous Movement:** Enable **Arrow Keys**, **Emacs-style (`P/N/B/F`)**, and **Vi-style (`K/J/H/L`)** at the same time—switch postures effortlessly without changing settings!
+* **Floating Status HUD:** Always see your current mode, cursor coordinates (`X, Y`), cursor size, and active foreground color at a glance.
+* **Drawing Modes:**
+  * `MOVE` — Navigate the canvas freely.
+  * `AUTO_DRAW` — Paint continuously as you move.
+  * `AUTO_ERASE` — Erase continuously as you move.
+  * `SELECT` — Expand selection areas with the keyboard.
+* **Compact / Expanded HUD Toggle:** Press `Tab` to shrink the HUD when you want maximum canvas space.
+
+### 🚀 Installation
+1. Download `package.json` and `main.lua` (or the `.aseprite-extension` package from Releases).
+2. If building manually, select both `package.json` and `main.lua`, compress them into a `.zip` file, and rename the extension to `.aseprite-extension`.
+3. Open **Aseprite** and go to:  
+   `Edit > Preferences > Extensions > Add Extension`
+4. Select your `.aseprite-extension` file and click **OK**.
+5. Launch the HUD from:  
+   `File > AseType: Open / Focus Controller HUD`
+
+*(Tip: Assign a keyboard shortcut to `AseType: Open / Focus Controller HUD` in `Edit > Keyboard Shortcuts` so you can quickly refocus the HUD anytime!)*
+
+### 🎮 Default Controls
+
+| Key | Action |
+| :--- | :--- |
+| **Arrows** / **`P` `N` `B` `F`** | Move cursor (1px) |
+| **`Shift` + Move** | Fast move (default: 4px step) |
+| **`Space`** / **`Enter`** | Draw pixel at cursor |
+| **`X`** / **`Backspace`** | Erase pixel at cursor |
+| **`I`** | Eyedropper (Pick color at cursor) |
+| **`U`** | Undo |
+| **`D`** | Toggle `AUTO_DRAW` mode |
+| **`E`** | Toggle `AUTO_ERASE` mode |
+| **`V`** | Toggle `SELECT` mode |
+| **`[` / `]`** | Decrease / Increase cursor size (`1x1` – `16x16`) |
+| **`Tab`** | Toggle Compact / Standard HUD |
+| **`?`** / **`Right-Click`** | Open Settings dialog |
+| **`Esc`** | Reset to `MOVE` mode |
+
+---
+
 ## 🗺️ Roadmap / 今後の開発予定
 
-* [x] **v0.1.0:** Core keyboard movement, multi-profile support, basic HUD & modes / 基本移動、複数プロファイル同時対応、HUD・基本モード実装
-* [ ] **v0.2.0:** `[M]` safe-move key, line interpolation for fast auto-drawing, step-draw mode, and input responsiveness optimizations / `[M]` 安全復帰キー、高速連続描画時のライン補間、ステップ描画モード、入力レスポンス高速化
-* [ ] **Future:** Custom `.aseprite` animated mascot skins (idle, typing, combo, and sleepy ghost mode when inactive!) / カスタム `.aseprite` アニメーションスキン対応（待機・打鍵連動・コンボ・非アクティブ時のおやすみゴースト演出）
+* [x] **v0.1.0:** 基本移動、複数プロファイル同時対応、HUD・基本モード実装 / Core keyboard movement, multi-profile support, basic HUD & modes
+* [ ] **v0.2.0:** `[M]` 安全復帰キー、高速連続描画時のライン補間、ステップ描画モード、入力レスポンス高速化 / `[M]` safe-move key, line interpolation for fast auto-drawing, step-draw mode, and input responsiveness optimizations
+* [ ] **Future:** カスタム `.aseprite` アニメーションスキン対応（待機・打鍵連動・コンボ・非アクティブ時のおやすみゴースト演出） / Custom `.aseprite` animated mascot skins (idle, typing, combo, and sleepy ghost mode when inactive!)
 
 ---
 
 ## 📜 License & Copyright / ライセンス・著作権
 
-All rights reserved (Proprietary during early alpha development).  
-Licensing terms for open-source / distribution will be announced in future releases.  
-現在は初期アルファ開発段階のため、すべての権利を留保しています（オープンソースライセンスおよび配布条件については今後のリリースで公開予定です）。
+現在は初期アルファ開発段階のため、すべての権利を留保しています（オープンソースライセンスおよび配布条件については今後のリリースで公開予定です）。  
+All rights reserved (Proprietary during early alpha development). Licensing terms for open-source / distribution will be announced in future releases.
