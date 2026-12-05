@@ -21,17 +21,15 @@ AseType は、80年代のレトロPC（PC-88/98、MSX、X68000など）でキー
 
 ### 🌟 主な機能 (v0.2.0)
 
-• 複数移動プロファイルの同時有効化: カーソルキー、Emacs風（P/N/B/F）、Vi風（K/J/H/L） を同時に有効化可能。作業中に姿勢を変えても、設定を切り替えることなくシームレスに操作できます。  
-• 安心の [M] 安全復帰キー: どの描画・選択モードからでも [M]（または Esc）ひとつで、誤爆のないニュートラルな MOVE モードへ即座に復帰できます。  
 • 多彩な描画・選択モード:  
-• MOVE — キャンバス上を自由にカーソル移動  
-• AUTO_DRAW — カーソル移動に合わせて連続描画（Shift 高速移動時もブレゼンハム補間で途切れず描画）  
-• AUTO_ERASE — カーソル移動に合わせて連続消去（高速移動時もライン補間対応）  
-• STEP_DRAW — 1px移動時は1マス飛ばしの点線描画、Shift 高速移動時は着地点ごとに等間隔で点打ち  
+• MOVE — キーボード操作でキャンバス上を自由にカーソル移動  
+• AUTO_DRAW — カーソル移動と同時に連続描画（Shift 高速移動時もブレゼンハム補間で途切れず描画）  
+• AUTO_ERASE — カーソル移動と同時に連続消去（高速移動時もライン補間対応）  
+• STEP_DRAW — 1px移動時は1マス飛ばしの点線描画、Shiftキー併用による高速移動時は着地点ごとに等間隔で点打ち  
 • SELECT — キーボード操作で矩形選択範囲を拡張し、Space で選択範囲の塗りつぶし、X で選択範囲の消去が可能  
-• 専用ピクセル Undo / Redo ([U] / [R]): カーソル移動による選択範囲の履歴に邪魔されず、実際のドット描画・消去だけをダイレクトに取り消し・やり直しできます。  
 • カスタマイズ＆コンパクトHUD: Tab キーでHUDを最小化してキャンバスの視界を広く保てるほか、設定画面（? またはHUD右クリック）から Space キーのトグル動作切替や移動歩幅を変更できます。  
-
+• 複数移動プロファイルの同時有効化: カーソルキー、Emacs風（P/N/B/F）、Vi風（K/J/H/L）、などを同時に有効化可能。作業中に姿勢を変えて両手操作から片手操作に切り換えても、設定を切り替えることなくシームレスに操作できます。  
+• 安心の [M] 安全復帰キー: どの描画・選択モードからでも [M]（または Esc）ひとつで、誤爆のないニュートラルな MOVE モードへ即座に復帰できます。さりげなく重要かと思ってます(*^^*)。  
 ### 🚀 インストール方法
 
 1. package.json と main.lua をダウンロードします（またはReleasesから .aseprite-extension を入手します）。
@@ -81,7 +79,6 @@ Whether you want to rest your mouse hand, draw pixel art on a handheld device, o
 • AUTO_ERASE — Erase continuously as you move, with line interpolation support.
 • STEP_DRAW — Alternating 1px dotted lines on normal steps, or evenly spaced stamps at each landing spot on fast Shift-moves.
 • SELECT — Expand rectangular selections with the keyboard, then fill the entire selection with Space or clear it with X.
-• Dedicated Pixel Undo / Redo ([U] / [R]): Steps directly through your pixel edits without getting bogged down by cursor movement selection history.
 • Customizable & Compact HUD: Press Tab to shrink the HUD for maximum canvas space, or open Settings (? / Right-Click) to customize fast-move step size and Space key toggle behavior.
 
 ### 🚀 Installation
@@ -98,21 +95,21 @@ File > Scripts > AseType: Open / Focus Controller HUD
 ### 🎮 Default Controls
 
 
-Key	Action
-Arrows / P N B F	Move cursor (1px)
-Shift + Move	Fast move (default: 4px step)
-M / Esc	Safe reset to MOVE mode
-Space / Enter	Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)
-X / Backspace	Erase pixel at cursor (clears entire selection in SELECT mode)
-I	Eyedropper (Pick color at cursor)
-U / R	Undo / Redo pixel actions
-D	Toggle AUTO_DRAW mode
-E	Toggle AUTO_ERASE mode
-S	Toggle STEP_DRAW mode
-V	Toggle SELECT mode
-[ / ]	Decrease / Increase cursor size (1x1 – 16x16)
-Tab	Toggle Compact / Standard HUD
-? / Right-Click	Open Settings dialog
+Key	Action  
+Arrows / P N B F	Move cursor (1px)  
+Shift + Move	Fast move (default: 4px step)  
+M / Esc	Safe reset to MOVE mode  
+Space / Enter	Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)  
+X / Backspace	Erase pixel at cursor (clears entire selection in SELECT mode)  
+I	Eyedropper (Pick color at cursor)  
+U / R	Undo / Redo pixel actions  
+D	Toggle AUTO_DRAW mode  
+E	Toggle AUTO_ERASE mode  
+S	Toggle STEP_DRAW mode  
+V	Toggle SELECT mode  
+[ / ]	Decrease / Increase cursor size (1x1 – 16x16)  
+Tab	Toggle Compact / Standard HUD  
+? / Right-Click	Open Settings dialog  
 
 
 ## 🗺️ Roadmap / 今後の開発予定
