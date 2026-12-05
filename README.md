@@ -115,7 +115,7 @@ Tab	Toggle Compact / Standard HUD
 ? / Right-Click	Open Settings dialog
 
 
-### 🗺️ Roadmap / 今後の開発予定
+## 🗺️ Roadmap / 今後の開発予定
 
 • v0.1.0: 基本移動、複数プロファイル同時対応、HUD・基本モード実装 / Core keyboard movement, multi-profile support, basic HUD & modes
 • v0.2.0 (In Progress):
@@ -123,7 +123,7 @@ Tab	Toggle Compact / Standard HUD
 • 残りの v0.2.0 予定タスクの実装・調整 / Remaining planned v0.2.0 enhancements & polish
 • Future: カスタム .aseprite アニメーションスキン対応（待機・打鍵連動・コンボ・非アクティブ時のおやすみゴースト演出） / Custom .aseprite animated mascot skins (idle, typing, combo, and sleepy ghost mode when inactive!)
 
-### 📜 License & Copyright / ライセンス・著作権
+## 📜 License & Copyright / ライセンス・著作権
 
 現在は初期アルファ開発段階のため、すべての権利を留保しています（オープンソースライセンスおよび配布条件については今後のリリースで公開予定です）。
 All rights reserved (Proprietary during early alpha development). Licensing terms for open-source / distribution will be announced in future releases.
