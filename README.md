@@ -97,7 +97,7 @@ File > Scripts > AseType: Open / Focus Controller HUD
 
 Key	Action  
 Arrows / P N B F	-- Move cursor (1px)  
-Shift + Move	-- Fast move (default: 4px step)  
+Shift + Move	-- Fast move (default: 4px step) Move Cursor just like Jaunting. (๑•̀ㅁ•́๑)  
 M / Esc	-- Safe reset to MOVE mode  
 Space / Enter	-- Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)  
 X / Backspace	-- Erase pixel at cursor (clears entire selection in SELECT mode)  
