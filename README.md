@@ -96,20 +96,20 @@ File > Scripts > AseType: Open / Focus Controller HUD
 
 
 Key	Action  
-Arrows / P N B F	Move cursor (1px)  
-Shift + Move	Fast move (default: 4px step)  
-M / Esc	Safe reset to MOVE mode  
-Space / Enter	Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)  
-X / Backspace	Erase pixel at cursor (clears entire selection in SELECT mode)  
-I	Eyedropper (Pick color at cursor)  
-U / R	Undo / Redo pixel actions  
-D	Toggle AUTO_DRAW mode  
-E	Toggle AUTO_ERASE mode  
-S	Toggle STEP_DRAW mode  
-V	Toggle SELECT mode  
-[ / ]	Decrease / Increase cursor size (1x1 – 16x16)  
-Tab	Toggle Compact / Standard HUD  
-? / Right-Click	Open Settings dialog  
+Arrows / P N B F	-- Move cursor (1px)  
+Shift + Move	-- Fast move (default: 4px step)  
+M / Esc	-- Safe reset to MOVE mode  
+Space / Enter	-- Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)  
+X / Backspace	-- Erase pixel at cursor (clears entire selection in SELECT mode)  
+I	-- Eyedropper (Pick color at cursor)  
+U / R	-- Undo / Redo AseType actions  
+D	-- Toggle AUTO_DRAW mode  
+E	-- Toggle AUTO_ERASE mode  
+S	-- Toggle STEP_DRAW mode  
+V	-- Toggle SELECT mode  
+[ / ]	-- Decrease / Increase cursor size (1x1 – 16x16)  
+Tab	-- Toggle Compact / Standard AseType Window HUD  
+? / Right-Click	-- Open Settings dialog  
 
 
 ## 🗺️ Roadmap / 今後の開発予定
