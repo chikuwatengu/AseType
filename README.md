@@ -48,7 +48,7 @@ File > Scripts > AseType: Open / Focus Controller HUD
 矢印キー / P N B F	-- カーソル移動（1px）  
 Shift + 移動キー	-- 高速移動（初期設定：4px単位）コマンド名愛称 : ジョウント  
 M / Esc	-- MOVE（通常移動モード）へ安全復帰  
-Space / Enter	-- カーソル位置にドットを打つ（SELECT モード時は選択範囲全体を塗りつぶし／設定で AUTO_DRAW トグルに変更可）  
+Space / Enter	-- カーソル位置にドットを打つ（SELECT モード時は選択範囲全体を塗りつぶし）  
 X / Backspace	-- カーソル位置のドットを消す（SELECT モード時は選択範囲全体を消去）  
 I	-- スポイト（カーソル位置の色を前景色に取得）  
 U / R	-- AseTypeコマンドの、Undo（元に戻す） / Redo（やり直す）  
@@ -99,7 +99,7 @@ Key	Action
 Arrows / P N B F	-- Move cursor (1px)  
 Shift + Move	-- Fast move (default: 4px step) Move Cursor just like Jaunting. (๑•̀ㅁ•́๑)  
 M / Esc	-- Safe reset to MOVE mode  
-Space / Enter	-- Draw pixel at cursor (fills entire selection in SELECT mode; optional AUTO_DRAW toggle in Settings)  
+Space / Enter	-- Draw pixel at cursor (fills entire selection in SELECT mode)  
 X / Backspace	-- Erase pixel at cursor (clears entire selection in SELECT mode)  
 I	-- Eyedropper (Pick color at cursor)  
 U / R	-- Undo / Redo AseType actions  
