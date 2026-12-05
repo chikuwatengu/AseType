@@ -45,20 +45,20 @@ File > Scripts > AseType: Open / Focus Controller HUD
 
 
 キー	操作内容
-矢印キー / P N B F	カーソル移動（1px）
-Shift + 移動キー	高速移動（初期設定：4px単位）
-M / Esc	MOVE（通常移動モード）へ安全復帰
-Space / Enter	カーソル位置にドットを打つ（SELECT モード時は選択範囲全体を塗りつぶし／設定で AUTO_DRAW トグルに変更可）
-X / Backspace	カーソル位置のドットを消す（SELECT モード時は選択範囲全体を消去）
-I	スポイト（カーソル位置の色を前景色に取得）
-U / R	Undo（元に戻す） / Redo（やり直す）
-D	AUTO_DRAW（連続描画モード）の切り替え
-E	AUTO_ERASE（連続消去モード）の切り替え
-S	STEP_DRAW（ステップ描画モード）の切り替え
-V	SELECT（範囲選択モード）の切り替え
-[ / ]	カーソルサイズの縮小 / 拡大（1x1 〜 16x16）
-Tab	HUDのコンパクト表示 / 標準表示の切り替え
-? / HUD上で右クリック	設定ダイアログを開く
+矢印キー / P N B F	カーソル移動（1px）  
+Shift + 移動キー	高速移動（初期設定：4px単位）  
+M / Esc	MOVE（通常移動モード）へ安全復帰  
+Space / Enter	カーソル位置にドットを打つ（SELECT モード時は選択範囲全体を塗りつぶし／設定で AUTO_DRAW トグルに変更可）  
+X / Backspace	カーソル位置のドットを消す（SELECT モード時は選択範囲全体を消去）  
+I	スポイト（カーソル位置の色を前景色に取得）  
+U / R	Undo（元に戻す） / Redo（やり直す）  
+D	AUTO_DRAW（連続描画モード）の切り替え  
+E	AUTO_ERASE（連続消去モード）の切り替え  
+S	STEP_DRAW（ステップ描画モード）の切り替え  
+V	SELECT（範囲選択モード）の切り替え  
+[ / ]	カーソルサイズの縮小 / 拡大（1x1 〜 16x16）  
+Tab	HUDのコンパクト表示 / 標準表示の切り替え  
+? / HUD上で右クリック	設定ダイアログを開く  
 
 
 ## 🇬🇧 English
